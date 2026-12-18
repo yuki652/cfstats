@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "cfstats",
+	"version": "${version}",
+	"name": "CF Stats",
+	"description": "เก็บสถิติผล /cf (coinflip) จากแชท: หัว/ก้อย, อัตราชนะ, กำไร/ขาดทุน, เดิมพันสูงสุด แสดงบน HUD และคำสั่ง /cfstats",
+	"authors": ["you"],
+	"license": "CC0-1.0",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"th.cfstats.CfStatsClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
